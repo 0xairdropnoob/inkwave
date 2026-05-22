@@ -1,0 +1,25 @@
+models:
+  research:
+    primary: mimo-v2.5
+    fallback: deepseek-v3
+  draft:
+    primary: claude-sonnet-4
+    fallback: claude-opus-4
+  editor:
+    primary: gpt-4o
+    fallback: claude-sonnet-4
+  translate:
+    primary: gemini-2.5-pro
+  summarize:
+    primary: doubao-pro
+
+quality:
+  min_readability: 70
+  min_factuality: 80
+  max_cost_per_post: 0.50
+
+agents:
+  orchestrator: hermes
+  research_agent: claude-code
+  draft_agent: claude-code
+  editor_agent: opencode
